@@ -210,6 +210,10 @@ alter table public.story_pages    enable row level security;
 alter table public.event_settings enable row level security;
 alter table public.admins         enable row level security;
 
+-- Needed when the project was created with "Grant API access to new tables
+-- automatically" switched off. Harmless if it was already granted.
+grant usage on schema public to anon, authenticated;
+
 -- Guests may never write directly; belt and braces on top of RLS.
 revoke insert, update, delete, truncate on public.players, public.ingredients,
   public.story_pages, public.event_settings, public.admins from anon;

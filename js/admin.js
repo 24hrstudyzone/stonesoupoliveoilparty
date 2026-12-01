@@ -117,7 +117,7 @@
   function storyHtml() {
     let h = `<div class="card help"><b>How story text works.</b> Each line is a paragraph. Put sound words between stars: <code>*TAP. TAP. TAP.*</code> makes them bold and bouncy.
       Keep the special lines where they are: <code>[[CHOICE]]</code> on page 4 (the name and ingredient form), <code>[[NEIGHBORS]]</code> on page 5 (the list of real guests), <code>[[INVITATION]]</code> on page 7 (the invitation card).
-      The cover title and subtitle come from Event details.</div><div class="pages">`;
+      On the Cover, the first line is the big title and every other line goes underneath it.</div><div class="pages">`;
     for (let n = 0; n <= 8; n++) {
       const pg = data.pages[n] || { page_number: n, text: "" };
       const custom = safeUrl(pg.illustration_url);

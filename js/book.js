@@ -357,10 +357,16 @@
   function coverHtml() {
     const ev = S.data.event;
     const me = S.me;
+    // The cover shows the Cover page's text from the admin page: the first
+    // line is the big title, every other line sits underneath it.
+    // If that text is empty, fall back to the event title and subtitle.
+    const lines = String((S.data.pages[0] || {}).text || "").split("\n").map((l) => l.trim()).filter(Boolean);
+    const title = lines.length ? lines[0] : ev.title || "Stone Soup";
+    const subs = lines.length ? lines.slice(1) : ev.subtitle ? [ev.subtitle] : [];
     return `<div class="cover-wrap"><div class="cover" id="cover">
       <div class="plate">${artHtml(0)}</div>
-      <h1>${esc(ev.title || "Stone Soup")}</h1>
-      ${ev.subtitle ? `<p class="sub">${esc(ev.subtitle)}</p>` : ""}
+      <h1${title.length > 14 ? ' class="long"' : ""}>${inline(title)}</h1>
+      ${subs.map((s) => `<p class="sub">${inline(s)}</p>`).join("")}
       ${me ? `<p class="welcome">Welcome back, <b>${esc(me.name)}</b>!</p>` : ""}
       <div class="actions">${me
         ? '<button class="btn" type="button" data-go="1">Read the story again</button><button class="btn ghost" type="button" data-go="8">Go to the Village Wall</button>'

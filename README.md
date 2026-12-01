@@ -111,6 +111,8 @@ the host".
 **Story pages tab:**
 - Edit any page's text and press *Save page*. One line is one paragraph.
   `*WORDS*` between stars become bold, bouncy sound words.
+- The **Cover** text is what the book's cover shows: the first line is the
+  big title, every other line sits underneath it.
 - Keep the special lines in place: `[[CHOICE]]` (page 4), `[[NEIGHBORS]]`
   (page 5), `[[INVITATION]]` (page 7).
 - Replace a page's picture by uploading an image (under 5 MB) or pasting an
@@ -118,7 +120,7 @@ the host".
   pictures replace the hand-lettered sound words too, since those are part of
   the built-in drawing.
 
-**Event details tab:** title, subtitle, date, time, an optional location,
+**Event details tab:** the title and subtitle on the invitation card (page 7), the date, time, an optional location,
 the notes on the invitation card, and the host stone's text.
 
 **Reset tab:** type `RESET` and press *Reset everything* to delete all guests,

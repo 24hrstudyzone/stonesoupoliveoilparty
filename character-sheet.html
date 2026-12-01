@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Stone Soup Character Sheet</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=Alegreya&display=swap">
+<style>
+  body { margin: 0; background: #fdf8ec; color: #3b2a1f; font-family: "Alegreya", Georgia, serif; padding: 16px; }
+  h1 { font-family: "IM Fell English SC", Georgia, serif; font-weight: 400; margin: 0 0 4px; }
+  .sheet { overflow-x: auto; } .sheet svg { width: 100%; min-width: 760px; height: auto; }
+  ul { max-width: 70ch; }
+</style>
+</head>
+<body>
+<h1>Stone Soup: character sheet</h1>
+<p>Every page draws these characters from the same code in <code>js/art.js</code>, so they look identical everywhere.</p>
+<div class="sheet" id="sheet"></div>
+<ul>
+  <li><b>The stranger:</b> long wavy loose black hair, faded red patched cloak, plain tunic, brown boots, big dented iron pot.</li>
+  <li><b>Baker:</b> short and round, flour-dusted white apron, crossed arms; a long loaf.</li>
+  <li><b>Grandma:</b> tiny and bent, dusty blue shawl, squinting; walking stick.</li>
+  <li><b>Fisherman:</b> wiry, mustard shirt, rolled-up trousers; net and bucket.</li>
+  <li><b>Butcher:</b> tall and burly, brown apron, big grin; string of sausages.</li>
+  <li><b>Magician:</b> lanky, bent pointy hat, faded purple cape; pulls things from his hat.</li>
+  <li><b>Farmer 1:</b> tall and thin, green vest, straw in mouth; basket of vegetables.</li>
+  <li><b>Farmer 2:</b> short and sturdy, olive green kerchief; goat on a rope.</li>
+  <li><b>Village kids:</b> small, barefoot, plain coloured shirts; peeking and pointing.</li>
+</ul>
+<script src="js/art.js"></script>
+<script>document.getElementById("sheet").innerHTML = StoneArt.characterSheet();</script>
+</body>
+</html>

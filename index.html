@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stone Soup</title>
+<meta name="description" content="Hot Pot Night &amp; Olive Oil Bottling Party. Read the story, pick what you'll bring, and see who's coming.">
+<meta name="theme-color" content="#7b5232">
+<meta property="og:title" content="Stone Soup: Hot Pot Night &amp; Olive Oil Bottling Party">
+<meta property="og:description" content="Read the story, pick what you'll bring to the pot, and see who's coming.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:wght@400;700&family=Chewy&family=Gochi+Hand&family=IM+Fell+English+SC&display=swap">
+<link rel="stylesheet" href="css/book.css">
+</head>
+<body>
+<div class="app">
+  <div class="topbar">
+    <span class="where" id="where" aria-live="polite"></span>
+    <span id="demoFlag"></span>
+    <button class="icon-btn" id="soundBtn" type="button" aria-pressed="false" aria-label="Page-turn sound: off">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path class="on" d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12" hidden/><path class="off" d="m17 9 5 6m0-6-5 6"/></svg>
+      <span id="soundLbl">Sound off</span>
+    </button>
+  </div>
+  <main class="book" id="book" aria-live="polite">
+    <div class="loading" id="loading">Opening the book...</div>
+  </main>
+  <nav class="nav" id="nav" aria-label="Turn the pages" hidden>
+    <button class="turn" id="prevBtn" type="button" aria-label="Previous page">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg><span class="lbl">Back</span>
+    </button>
+    <div class="dots" id="dots"></div>
+    <button class="turn" id="nextBtn" type="button" aria-label="Next page">
+      <span class="lbl" id="nextLbl">Next</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+    </button>
+  </nav>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="js/config.js"></script>
+<script src="js/defaults.js"></script>
+<script src="js/data.js"></script>
+<script src="js/art.js"></script>
+<script src="js/plates.js"></script>
+<script src="js/stones.js"></script>
+<script src="js/book.js"></script>
+</body>
+</html>

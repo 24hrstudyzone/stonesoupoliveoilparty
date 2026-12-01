@@ -141,6 +141,7 @@
       <div class="field"><label for="msgIn">Leave a note for the village (optional)</label>
         <textarea id="msgIn" name="message" maxlength="140" placeholder="Say something to the village...">${esc(S.msg)}</textarea>
         <div class="counter" id="msgCount">${S.msg.length}/140</div></div>
+      <p class="hint">We only save your name, what you're bringing and your note. Everyone with the invitation can see them on the Village Wall, so please leave out phone numbers, addresses and anything private.</p>
       <div class="alert" id="formErr" role="alert">${esc(S.formError)}</div>
       <div class="submit-row"><button class="btn" type="submit" id="addBtn">Add to the pot!</button></div>
     </form>`;
